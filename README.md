@@ -24,6 +24,8 @@ uniformly dense and has no cyclic base ordering.
 
 ## Verification scope and historical notes
 
+Lean formalization of the proof is provided under the verification/ directory as a zip file and
+successfully passed checking by Lean 4.19.0 compiler with Mathlib 4.19.0.
 The human proof allows arbitrary placement of the selected cycle edges.
 The accompanying Lean construction chooses consecutive selected edges; it
 proves the full existential parameter family. The planar-dual exposition
@@ -35,10 +37,6 @@ the previous build and axiom audit; the archive was not rebuilt as part of
 typesetting this paper.
 
 No claim of historical priority or global minimality is made.
-
-## The Lean verification
-Lean formalization of the proof is provided under the verification/ directory as a zip file and
-successfully passed checking by Lean 4.19.0 compiler with Mathlib 4.19.0. 
 
 ## How to cite
 
