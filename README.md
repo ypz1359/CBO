@@ -35,3 +35,23 @@ the previous build and axiom audit; the archive was not rebuilt as part of
 typesetting this paper.
 
 No claim of historical priority or global minimality is made.
+
+## How to Cite
+
+If you reference this paper or the Lean formalization, please cite:
+
+**Plain text (AMS / standard):**
+> Y. Zhang, *A family of connected and uniformly dense graphs with no cyclic base orderings*, Zenodo (2026). https://doi.org/10.5281/zenodo.25477066
+
+**BibTeX:**
+```bibtex
+@misc{zhang2026cyclic,
+  author       = {Zhang, Yaoping},
+  title        = {A family of connected and uniformly dense graphs with no cyclic base orderings},
+  year         = {2026},
+  month        = dec,
+  publisher    = {Zenodo},
+  doi          = {10.5281/zenodo.25477066},
+  url          = {[https://doi.org/10.5281/zenodo.25477066](https://doi.org/10.5281/zenodo.25477066)}
+}
+```
