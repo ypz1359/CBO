@@ -40,7 +40,7 @@ No claim of historical priority or global minimality is made.
 Lean formalization of the proof is provided under the verification/ directory as a zip file and
 successfully passed checking by Lean 4.19.0 compiler with Mathlib 4.19.0. 
 
-## How to Cite
+## How to cite
 
 If you reference this paper or the Lean formalization, please cite:
 
