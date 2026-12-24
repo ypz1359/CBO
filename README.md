@@ -43,7 +43,7 @@ No claim of historical priority or global minimality is made.
 If you reference this paper or the Lean formalization, please cite:
 
 **Plain text (AMS / standard):**
-> Y. Zhang, *A family of connected and uniformly dense graphs with no cyclic base orderings*, Zenodo (2026). https://doi.org/10.5281/zenodo.25477066
+> Y. Zhang, *A family of connected and uniformly dense graphs with no cyclic base orderings*, Zenodo (2026). https://doi.org/10.5281/zenodo.25477065
 
 **BibTeX:**
 ```bibtex
@@ -53,7 +53,7 @@ If you reference this paper or the Lean formalization, please cite:
   year         = {2026},
   month        = dec,
   publisher    = {Zenodo},
-  doi          = {10.5281/zenodo.25477066},
-  url          = {[https://doi.org/10.5281/zenodo.25477066](https://doi.org/10.5281/zenodo.25477066)}
+  doi          = {10.5281/zenodo.25477065},
+  url          = {[https://doi.org/10.5281/zenodo.25477065](https://doi.org/10.5281/zenodo.25477065)}
 }
 ```
